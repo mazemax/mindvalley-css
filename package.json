@@ -1,0 +1,15 @@
+{
+  "name": "mindvalley-css",
+  "version": "1.0.0",
+  "description": "Download and combine CSS files from mindvalley.com/selfreset",
+  "main": "download-css.js",
+  "scripts": {
+    "start": "node download-css.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
